@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="index.css">
+    </head>
+    <body>
+        <div class="title">
+            <h1>Puzzle Fragment</h1>
+            <p>Insert a picture to start a puzzle</p>
+        </div>
+        <div class="controls">
+            <input type="file" id="upload">
+            <select name="" id="difficulty">
+                <option value="3"> Easy (3x3)</option>
+                <option value="4"> Medium (4x4)</option>
+                <option value="5"> Hard (5x5)</option>
+            </select>
+
+            <button id="start"> Start Puzzle</button>
+        </div>
+
+        <div id="previewContainer">
+            <img id="previewImage">
+        </div>
+        
+        <div id="puzzle"></div>
+        
+        <script src="script.js"></script>
+    </body>
+</html>
